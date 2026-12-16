@@ -45,7 +45,7 @@ Zde lze najít všechny podklady, dokumentaci a informace o průběhu projektu.
 
 * `docs/` – textové soubory a dokumenty:
   #### 2. kontrolní bod (do 18. 12. 2026):
-    - osnova práce a text práce (7-8 normostran): <a href="">1. kontrolní bod</a>
+    - osnova práce a text práce (7-8 normostran): <a href="">2. kontrolní bod</a>
 
 ---
 
