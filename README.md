@@ -43,6 +43,10 @@ Zde lze najít všechny podklady, dokumentaci a informace o průběhu projektu.
   #### 1. kontrolní bod (do 13. 11. 2026):
     - osnova práce a text práce (3-4 normostrany): <a href="maturitn_prace_kontrolni_bod_1.md">1. kontrolní bod</a>
 
+* `docs/` – textové soubory a dokumenty:
+  #### 2. kontrolní bod (do 18. 12. 2026):
+    - osnova práce a text práce (7-8 normostran): <a href="">1. kontrolní bod</a>
+
 ---
 
 ## 📅 Harmonogram / Stavy
