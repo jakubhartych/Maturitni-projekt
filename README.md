@@ -22,7 +22,7 @@ Zde lze najít všechny podklady, dokumentaci a informace o průběhu projektu.
 
 **Zapůjčené vybavení školy:**
 
-<img src="Média3.jpeg" width="214" height="134" alt="Počítač"><img src="Média (1).jpeg" width="214" height="134" alt="Myš"><img src="Média (3).jpeg" width="214" height="134" alt="karta">
+<img src="network/HA400.jpeg" width="214" height="134" alt="Počítač"><img src="network/mys.jpeg" width="214" height="134" alt="Myš"><img src="network/micSDsHAOS.jpeg" width="214" height="134" alt="karta">
   #### názvy vybavení:
     - Raspberry Pi 400 s Home Assistant OS (HAOS)
     - Myš
@@ -30,7 +30,7 @@ Zde lze najít všechny podklady, dokumentaci a informace o průběhu projektu.
 
 **Vybavení autora zadané práce:**
 
-<img src="Média (4).jpg" width="214" height="134" alt="PICO"><img src="Média (5).jpg" width="214" height="134" alt="USB"><img src="Média (6).jpg" width="214" height="134" alt="Kabel">
+<img src="network/malinaPI.jpg" width="214" height="134" alt="PICO"><img src="network/USBsConfigjpg" width="214" height="134" alt="USB"><img src="network/rekuce.jpg" width="214" height="134" alt="Kabel">
   #### názvy vybavení:
     - Raspberry PI PICO W (Zigbee / Wi-Fi chytrý spotřebič)
     - CONFIG USB
@@ -41,7 +41,7 @@ Zde lze najít všechny podklady, dokumentaci a informace o průběhu projektu.
 
 * `docs/` – textové soubory a dokumenty:
   #### 1. kontrolní bod (do 13. 11. 2026):
-    - osnova práce a text práce (3-4 normostrany): <a href="maturitn_prace_kontrolni_bod_1.md">1. kontrolní bod</a>
+    - osnova práce a text práce (3-4 normostrany): <a href="docs/maturitn_prace_kontrolni_bod_1.md">1. kontrolní bod</a>
 
   #### 2. kontrolní bod (do 18. 12. 2026):
     - osnova práce a text práce (7-8 normostran): <a href="">2. kontrolní bod</a>
