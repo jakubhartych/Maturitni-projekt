@@ -30,7 +30,7 @@ Zde lze najít všechny podklady, dokumentaci a informace o průběhu projektu.
 
 **Vybavení autora zadané práce:**
 
-<img src="network/malinaPI.jpg" width="214" height="134" alt="PICO"><img src="network/USBsConfigjpg" width="214" height="134" alt="USB"><img src="network/rekuce.jpg" width="214" height="134" alt="Kabel">
+<img src="network/malinaPI.jpg" width="214" height="134" alt="PICO"><img src="network/USBsConfig.jpg" width="214" height="134" alt="USB"><img src="network/rekuce.jpg" width="214" height="134" alt="Kabel">
   #### názvy vybavení:
     - Raspberry PI PICO W (Zigbee / Wi-Fi chytrý spotřebič)
     - CONFIG USB
