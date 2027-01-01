@@ -1,0 +1,12 @@
+# Citlivé údaje Home Assistant / ESPHome
+secrets.yaml
+**/secrets.yaml
+*.key
+*.pem
+*.crt
+
+# Lokální soubory editorů a systému
+.vscode/
+Thumbs.db
+desktop.ini
+*.log
