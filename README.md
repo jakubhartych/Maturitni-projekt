@@ -47,6 +47,9 @@ Zde lze najít všechny podklady, dokumentaci a informace o průběhu projektu.
   #### 2. kontrolní bod (do 18. 12. 2026):
     - osnova práce a text práce (7-8 normostran): <a href="docs/maturitni-prace-2-kontrolni-bod.md">2. kontrolní bod</a>
 
+  #### 3. kontrolní bod (do 15. 1. 2027):
+    - osnova práce a text práce (7-8 normostran): <a href="docs/maturitni-prace-2-kontrolni-bod.md">3. kontrolní bod</a>
+
 ---
 
 ## 📅 Harmonogram / Stavy
