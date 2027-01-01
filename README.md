@@ -8,6 +8,7 @@ Zde lze najít všechny podklady, dokumentaci a informace o průběhu projektu.
 ## 📌 O projektu
 * **Autor práce:** Jakub Hartych
 * **Vedoucí práce:** Ing. Jiří Vintera
+* **Další vedoucí:** Ing. Matěj Habr
 * **Školní rok:** 2026 / 2027
 * **Název školy:** Střední průmyslová škola elektrotechniky a informačních technologií, Dobruška
 * **Téma:** Home assistant – domácí automatizace s ukázkou ovládání světel
