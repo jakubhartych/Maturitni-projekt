@@ -1,0 +1,12 @@
+- id: maturita_haos_startup_check
+  alias: "Maturita - kontrola startu HAOS"
+  description: "Zapíše do záznamu událostí, že Home Assistant naběhl a YAML automatizace fungují."
+  triggers:
+    - trigger: homeassistant
+      event: start
+  actions:
+    - action: logbook.log
+      data:
+        name: "Maturita"
+        message: "HAOS start OK - automatizace z automations.yaml jsou aktivní."
+  mode: single
