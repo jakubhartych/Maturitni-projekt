@@ -28,6 +28,7 @@ Zde lze najít všechny podklady, dokumentaci a informace o průběhu projektu.
     - Raspberry Pi 400 s Home Assistant OS (HAOS)
     - Myš
     - MicroSD karta
+    - Mikrotik router
 
 **Vybavení autora zadané práce:**
 
