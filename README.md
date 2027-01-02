@@ -23,7 +23,7 @@ Zde lze najít všechny podklady, dokumentaci a informace o průběhu projektu.
 
 **Zapůjčené vybavení školy:**
 
-<img src="network/HA400.jpeg" width="214" height="134" alt="Počítač"><img src="network/mys.jpeg" width="214" height="134" alt="Myš"><img src="network/micSDsHAOS.jpeg" width="214" height="134" alt="karta">
+<img src="network/HA400.jpeg" width="214" height="134" alt="počítač"><img src="network/mys.jpeg" width="214" height="134" alt="myš"><img src="network/micSDsHAOS.jpeg" width="214" height="134" alt="karta"><img src="network/router.jpg" width="214" height="134" alt="router">
   #### názvy vybavení:
     - Raspberry Pi 400 s Home Assistant OS (HAOS)
     - Myš
